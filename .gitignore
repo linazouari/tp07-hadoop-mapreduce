@@ -1,0 +1,7 @@
+output/*
+!output/.gitkeep
+data/campus_events_big.csv
+*.log
+*.tmp
+.venv/
+__pycache__/
